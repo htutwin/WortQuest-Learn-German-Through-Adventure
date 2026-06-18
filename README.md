@@ -1,4 +1,4 @@
-# WortQuest:Learn German Through Adventure
+# WortQuest: Learn German Through Adventure
 
 A browser-based RPG where you explore, interact with characters, and answer questions to practice and learn German vocabulary, grammar, and phrases.
 
